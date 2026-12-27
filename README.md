@@ -1,22 +1,57 @@
-# Homebrew Tap for dadada98hu
+# dadada98hu/homebrew-tap
 
-Official Homebrew Casks for open-source macOS apps maintained by [@dadada98hu](https://github.com/dadada98hu).
+Official Homebrew Cask tap for small, zero-dependency, MIT-licensed macOS utilities maintained by [@dadada98hu](https://github.com/dadada98hu).
 
-## Install EdgePad
+## Quick Install
 
 ```bash
 brew install --cask dadada98hu/tap/edge-pad
 ```
 
-Or tap first:
+Or add the tap once and install any cask by short name:
 
 ```bash
 brew tap dadada98hu/tap
 brew install --cask edge-pad
 ```
 
-### Available Casks
+## Available Casks & Formulae
 
-| Cask | Description | Repo |
-| :--- | :--- | :--- |
-| `edge-pad` | Transparent, zero-dependency Swift 6 macOS trackpad edge-gesture & light-utility menu bar app (8 languages, macOS 15+) | [`dadada98hu/edge-pad`](https://github.com/dadada98hu/edge-pad) |
+| Name | Type | Version | Description | Platform | Source |
+| :--- | :---: | :---: | :--- | :--- | :--- |
+| **`edge-pad`** | Cask | `v1.2.3` | Slide Mac trackpad edges for brightness, volume, and scroll with a notch-aware pill HUD and live contact visualizer (Swift 6, 8 languages, 0 deps) | macOS 15+ · Apple silicon | [`dadada98hu/edge-pad`](https://github.com/dadada98hu/edge-pad) |
+
+*(CLI formulae will appear here as additional open-source macOS tools ship.)*
+
+## Upgrade & Uninstall
+
+```bash
+# Upgrade installed casks
+brew upgrade --cask dadada98hu/tap/edge-pad
+
+# Uninstall and remove preference files
+brew uninstall --cask --zap edge-pad
+```
+
+## Ad-hoc Signing & SHA-256 Verification
+
+All prebuilt open-source macOS binaries distributed via this tap are **ad-hoc signed** (no personal Apple Developer ID embedded), packaged without macOS `__MACOSX` archive metadata (`v1.2.3+`), and verified against the SHA-256 checksum pinned in each Cask file.
+
+If macOS Gatekeeper blocks first launch, clear the quarantine attribute once:
+
+```bash
+xattr -dr com.apple.quarantine /Applications/EdgePad.app
+```
+
+Prefer to compile locally? Every upstream repository supports one-command local builds with zero paid Apple Developer account.
+
+## Local Cask Audit (Maintainers)
+
+```bash
+brew style Casks/edge-pad.rb
+brew audit --cask --online Casks/edge-pad.rb
+```
+
+## License
+
+Cask definitions in this tap are licensed under [MIT](LICENSE).
