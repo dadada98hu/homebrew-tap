@@ -1,6 +1,6 @@
 cask "edge-pad" do
-  version "1.2.1"
-  sha256 "48b722de1dd3202ad48936529a1059c504052cbb03f916214d5018b2ebf37f89"
+  version "1.2.2"
+  sha256 "64a16830af16e70459f817f4156dc9f68f7536d4851bcbddfc2cffa32d90b75f"
 
   url "https://github.com/dadada98hu/edge-pad/releases/download/v#{version}/EdgePad-v#{version}-macOS.zip"
   name "EdgePad"
