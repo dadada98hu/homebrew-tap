@@ -49,7 +49,7 @@ Prefer to compile locally? Every upstream repository supports one-command local 
 
 ```bash
 brew style Casks/edge-pad.rb
-brew audit --cask --online Casks/edge-pad.rb
+brew audit --cask --online dadada98hu/tap/edge-pad
 ```
 
 ## License
